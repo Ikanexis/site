@@ -6,7 +6,7 @@
     <title>Ikanexis — Ingénierie logicielle</title>
     <meta
       name="description"
-      content="Ikanexis : ingénierie logicielle, architecture et refactoring. Faire juste assez, et le faire bien. ΜΗΔΕΝ ΑΓΑΝ — rien de trop."
+      content="Ikanexis, ingénierie logicielle : reprendre un projet en difficulté, alléger un code existant, construire un produit. Faire juste assez, et le faire bien."
     />
     <meta name="theme-color" content="#141414" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -29,7 +29,7 @@
           <nav aria-label="Navigation">
             <cluster-pk space="var(--s1)" align="center">
               <a class="nav-link" href="#services"><span lang="fr">Prestations</span><span lang="en">Services</span></a>
-              <a class="nav-link" href="#principes"><span lang="fr">Principes</span><span lang="en">Principles</span></a>
+              <a class="nav-link" href="#methode"><span lang="fr">Méthode</span><span lang="en">Method</span></a>
               <a class="nav-link" href="#contact">Contact</a>
               <div class="lang" role="group" aria-label="Langue / Language">
                 <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
@@ -44,23 +44,23 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <sidebar-pk side="right" sideWidth="18rem" contentWidth="58%" space="var(--s3)" noStretch>
+          <sidebar-pk side="right" sideWidth="16rem" contentWidth="62%" space="var(--s3)" noStretch>
             <stack-pk space="var(--s2)">
               <p class="eyebrow">
-                <span lang="fr">Ingénierie logicielle <b>·</b> France <b>·</b> à distance</span>
-                <span lang="en">Software engineering <b>·</b> France <b>·</b> remote</span>
+                <span lang="fr">Ingénierie logicielle <b>·</b> Tech lead indépendant <b>·</b> France</span>
+                <span lang="en">Software engineering <b>·</b> Independent tech lead <b>·</b> France</span>
               </p>
               <h1 id="hero-title">
-                <span lang="fr">Du logiciel.<span class="cut">Rien de trop.</span></span>
-                <span lang="en">Software.<span class="cut">Nothing in excess.</span></span>
+                <span lang="fr">Livrer l'essentiel.<span class="cut">Rien de trop.</span></span>
+                <span lang="en">Ship what matters.<span class="cut">Nothing more.</span></span>
               </h1>
               <p class="lede">
-                <span lang="fr">Concevoir, livrer, simplifier. Une ingénierie impitoyablement efficace, ancrée dans l'état de l'art.</span>
-                <span lang="en">Design, ship, simplify. Ruthlessly efficient engineering, grounded in the state of the art.</span>
+                <span lang="fr">Projet en retard, code devenu trop lourd, équipe qui s'enlise : je remets l'ensemble en état de livrer, puis je le garde simple.</span>
+                <span lang="en">A late project, a codebase grown too heavy, a team bogged down: I get it shipping again, then keep it simple.</span>
               </p>
               <cluster-pk space="var(--s-1)" align="center">
                 <ikx-button href="#contact">
-                  <span lang="fr">Parler d'un projet</span><span lang="en">Discuss a project</span>
+                  <span lang="fr">Parler de votre projet</span><span lang="en">Discuss your project</span>
                   <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" /></svg>
                 </ikx-button>
                 <ikx-button variant="quiet" href="https://github.com/ikanexis">GitHub</ikx-button>
@@ -78,17 +78,144 @@
         </center-pk>
       </section>
 
+      <!-- TODO(content): chiffres repris du CV — à confirmer avant mise en ligne. -->
+      <section class="facts-band" data-aria-label-fr="En chiffres" data-aria-label-en="In figures">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <dl class="facts">
+              <div>
+                <dt><span lang="fr">10 ans</span><span lang="en">10 years</span></dt>
+                <dd>
+                  <span lang="fr">de développement et de tech lead, chez des éditeurs et en secteurs régulés : banque, gestion d'actifs, aviation, service public.</span>
+                  <span lang="en">building software and leading teams, for software vendors and in regulated industries: banking, asset management, aviation, public sector.</span>
+                </dd>
+              </div>
+              <div>
+                <dt>26 → 9</dt>
+                <dd>
+                  <span lang="fr">microservices sur une plateforme de trading, pour rattraper neuf mois de retard.</span>
+                  <span lang="en">microservices on a trading platform, to make up a nine-month delay.</span>
+                </dd>
+              </div>
+              <div>
+                <dt>70+</dt>
+                <dd>
+                  <span lang="fr">ingénieurs formés au développement assisté par l'IA.</span>
+                  <span lang="en">engineers trained in AI-assisted development.</span>
+                </dd>
+              </div>
+          </dl>
+        </center-pk>
+      </section>
+
+      <section id="services" class="band" aria-labelledby="svc-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <stack-pk space="var(--s1)">
+              <ikx-section-title id="svc-title" data-eyebrow-fr="01 — Prestations" data-eyebrow-en="01 — Services">
+                <span lang="fr">Là où j'interviens</span><span lang="en">Where I come in</span>
+              </ikx-section-title>
+              <p class="sec-intro">
+                <span lang="fr">Seul ou intégré à votre équipe. Pour quelques semaines ou dans la durée.</span>
+                <span lang="en">On my own or embedded in your team. For a few weeks or for the long run.</span>
+              </p>
+            </stack-pk>
+            <grid-pk min="15rem" space="var(--s1)">
+              <ikx-card class="svc">
+                <span class="idx">I</span>
+                <h3><span lang="fr">Reprendre un projet en difficulté</span><span lang="en">Turn a struggling project around</span></h3>
+                <p>
+                  <span lang="fr">Retard, régressions, équipe sous pression. Je trouve ce qui bloque la livraison et je le lève, en commençant par ce qui coûte le plus.</span>
+                  <span lang="en">Delays, regressions, a team under pressure. I find what blocks delivery and remove it, starting with what costs the most.</span>
+                </p>
+                <p class="tags">audit · tech lead · delivery</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">II</span>
+                <h3><span lang="fr">Alléger un code existant</span><span lang="en">Lighten an existing codebase</span></h3>
+                <p>
+                  <span lang="fr">Dette technique, architecture trop ambitieuse, stack vieillissante. Les tests d'abord, pour sécuriser. Puis on simplifie, sans arrêter la production.</span>
+                  <span lang="en">Tech debt, over-engineered architecture, an ageing stack. Tests first, for safety. Then we simplify, without stopping production.</span>
+                </p>
+                <p class="tags">refactoring · TDD · legacy</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">III</span>
+                <h3><span lang="fr">Construire un produit</span><span lang="en">Build a product</span></h3>
+                <p>
+                  <span lang="fr">De la première ligne à la mise en production. Une architecture découpée selon votre métier, et un monolithe modulaire tant qu'il suffit.</span>
+                  <span lang="en">From the first line to production. An architecture shaped by your business, and a modular monolith for as long as it's enough.</span>
+                </p>
+                <p class="tags">Python · TypeScript · Java · DDD</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">IV</span>
+                <h3><span lang="fr">Outiller l'équipe, IA comprise</span><span lang="en">Equip the team, AI included</span></h3>
+                <p>
+                  <span lang="fr">Intégration continue, générateurs de projet, agents de code utilisés avec méthode. Et la formation qui va avec, pour que l'équipe s'en serve vraiment.</span>
+                  <span lang="en">Continuous integration, project scaffolding, coding agents used with discipline. And the training that goes with it, so the team actually uses them.</span>
+                </p>
+                <p class="tags">CI/CD · developer tooling · LLM agents</p>
+              </ikx-card>
+            </grid-pk>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="methode" class="band" aria-labelledby="pr-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="pr-title" data-eyebrow-fr="02 — Méthode" data-eyebrow-en="02 — Method">
+              <span lang="fr">Ma façon de travailler</span><span lang="en">How I work</span>
+            </ikx-section-title>
+            <ol class="principles">
+              <li>
+                <span class="rn" aria-hidden="true">I</span>
+                <h3><span lang="fr">Comprendre</span><span lang="en">Understand</span></h3>
+                <p>
+                  <span lang="fr">Votre métier d'abord, le code ensuite. Je ne propose rien avant d'avoir compris ce que vous vendez.</span>
+                  <span lang="en">Your business first, the code second. I propose nothing before I understand what you sell.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">II</span>
+                <h3><span lang="fr">Prouver</span><span lang="en">Prove</span></h3>
+                <p>
+                  <span lang="fr">Chaque changement arrive avec ses tests. Ce qui n'est pas vérifié n'est pas terminé.</span>
+                  <span lang="en">Every change comes with its tests. If it isn't verified, it isn't done.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">III</span>
+                <h3><span lang="fr">Couper</span><span lang="en">Cut</span></h3>
+                <p>
+                  <span lang="fr">Le code qui ne sert plus est supprimé. Moins il y en a, moins il vous coûte.</span>
+                  <span lang="en">Code that no longer serves is deleted. The less there is, the less it costs you.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">IV</span>
+                <h3><span lang="fr">Livrer</span><span lang="en">Ship</span></h3>
+                <p>
+                  <span lang="fr">En production, tôt et par petites étapes. Vous voyez le logiciel avancer, pas un rapport d'avancement.</span>
+                  <span lang="en">To production, early and in small steps. You watch the software move forward, not a progress report.</span>
+                </p>
+              </li>
+            </ol>
+          </stack-pk>
+        </center-pk>
+      </section>
+
       <section class="band" data-theme="dark" aria-labelledby="name-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
           <stack-pk space="var(--s3)">
-            <ikx-section-title id="name-title" data-eyebrow-fr="01 — Le nom" data-eyebrow-en="01 — The name">Ikanexis</ikx-section-title>
+            <ikx-section-title id="name-title" data-eyebrow-fr="03 — Le nom" data-eyebrow-en="03 — The name">Ikanexis</ikx-section-title>
             <div class="etym">
               <stack-pk class="term" space="var(--s-1)">
                 <p class="greek" lang="grc">ἱκανός</p>
                 <p class="translit">hikanós</p>
                 <p>
-                  <span lang="fr">Suffisant, capable. Ce qui est à la hauteur de la tâche, sans plus.</span>
-                  <span lang="en">Sufficient, capable. Equal to the task, and no more.</span>
+                  <span lang="fr">Suffisant, capable : à la hauteur de la tâche, sans excès.</span>
+                  <span lang="en">Sufficient, capable: equal to the task, and no more.</span>
                 </p>
               </stack-pk>
               <div class="plus" aria-hidden="true">+</div>
@@ -96,8 +223,8 @@
                 <p class="greek" lang="grc">ἕξις</p>
                 <p class="translit">héxis</p>
                 <p>
-                  <span lang="fr">Chez Aristote, la disposition acquise par la pratique. Le métier dans la main.</span>
-                  <span lang="en">In Aristotle, a disposition acquired through practice. Craft in the hand.</span>
+                  <span lang="fr">Chez Aristote, l'habileté qui ne s'acquiert que par la pratique.</span>
+                  <span lang="en">In Aristotle, the skill that only practice builds.</span>
                 </p>
               </stack-pk>
             </div>
@@ -109,109 +236,11 @@
                 <span lang="en">Do just enough, <em>and do it well.</em></span>
               </p>
               <p class="lineage">
-                <span lang="fr">Le laconisme spartiate, le rasoir d'Ockham, la maxime de Delphes. Le compas-rasoir de la marque forme un Λ, trace un arc et s'arrête là.</span>
-                <span lang="en">Spartan laconism, Ockham's razor, the Delphic maxim. The brand's razor-compass forms a Λ, draws one arc, and stops there.</span>
+                <span lang="fr">Le laconisme spartiate, le rasoir d'Ockham, la maxime de Delphes : trois façons de dire la même chose. Le compas-rasoir du logo trace un seul arc, puis s'arrête.</span>
+                <span lang="en">Spartan brevity, Ockham's razor, the Delphic maxim: three ways of saying the same thing. The razor-compass in the logo draws a single arc, then stops.</span>
               </p>
             </stack-pk>
             </div>
-          </stack-pk>
-        </center-pk>
-      </section>
-
-      <section id="services" class="band" aria-labelledby="svc-title">
-        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <stack-pk space="var(--s3)">
-            <stack-pk space="var(--s1)">
-              <ikx-section-title id="svc-title" data-eyebrow-fr="02 — Prestations" data-eyebrow-en="02 — Services">
-                <span lang="fr">Ce que je fais</span><span lang="en">What I do</span>
-              </ikx-section-title>
-              <p class="sec-intro">
-                <span lang="fr">Développeur et tech lead. J'interviens seul ou au sein de votre équipe.</span>
-                <span lang="en">Developer and tech lead. I work solo or embedded in your team.</span>
-              </p>
-            </stack-pk>
-            <grid-pk min="15rem" space="var(--s1)">
-              <ikx-card class="svc">
-                <span class="idx">I</span>
-                <h3><span lang="fr">Développement &amp; tech lead</span><span lang="en">Development &amp; tech lead</span></h3>
-                <p>
-                  <span lang="fr">Concevoir et livrer un produit, de l'architecture à la mise en production.</span>
-                  <span lang="en">Design and ship a product, from architecture to production.</span>
-                </p>
-                <p class="tags">Python · TypeScript · Java</p>
-              </ikx-card>
-              <ikx-card class="svc">
-                <span class="idx">II</span>
-                <h3><span lang="fr">Refactoring &amp; dette technique</span><span lang="en">Refactoring &amp; tech debt</span></h3>
-                <p>
-                  <span lang="fr">Ramener un code existant à l'essentiel. Les tests d'abord, puis on coupe.</span>
-                  <span lang="en">Bring an existing codebase back to essentials. Tests first, then we cut.</span>
-                </p>
-                <p class="tags">TDD · legacy · audit</p>
-              </ikx-card>
-              <ikx-card class="svc">
-                <span class="idx">III</span>
-                <h3>Architecture</h3>
-                <p>
-                  <span lang="fr">Modéliser le métier, découper par domaine. Un monolithe modulaire tant qu'il suffit.</span>
-                  <span lang="en">Model the domain, split by bounded context. A modular monolith for as long as it's enough.</span>
-                </p>
-                <p class="tags">DDD · modulith · clean architecture</p>
-              </ikx-card>
-              <ikx-card class="svc">
-                <span class="idx">IV</span>
-                <h3><span lang="fr">Outillage &amp; IA</span><span lang="en">Tooling &amp; AI</span></h3>
-                <p>
-                  <span lang="fr">Automatiser la chaîne de développement : CI, scaffolding, agents de code encadrés.</span>
-                  <span lang="en">Automate the delivery chain: CI, scaffolding, well-harnessed coding agents.</span>
-                </p>
-                <p class="tags">CI/CD · developer tooling · LLM agents</p>
-              </ikx-card>
-            </grid-pk>
-          </stack-pk>
-        </center-pk>
-      </section>
-
-      <section id="principes" class="band" aria-labelledby="pr-title">
-        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <stack-pk space="var(--s3)">
-            <ikx-section-title id="pr-title" data-eyebrow-fr="03 — Méthode" data-eyebrow-en="03 — Method">
-              <span lang="fr">Quatre principes</span><span lang="en">Four principles</span>
-            </ikx-section-title>
-            <ol class="principles">
-              <li>
-                <span class="rn" aria-hidden="true">I</span>
-                <h3><span lang="fr">Comprendre</span><span lang="en">Understand</span></h3>
-                <p>
-                  <span lang="fr">Le problème avant la solution. Le métier avant le code.</span>
-                  <span lang="en">The problem before the solution. The domain before the code.</span>
-                </p>
-              </li>
-              <li>
-                <span class="rn" aria-hidden="true">II</span>
-                <h3><span lang="fr">Prouver</span><span lang="en">Prove</span></h3>
-                <p>
-                  <span lang="fr">Un test écrit d'abord. Ce qui n'est pas vérifié n'est pas fini.</span>
-                  <span lang="en">A test written first. What isn't verified isn't done.</span>
-                </p>
-              </li>
-              <li>
-                <span class="rn" aria-hidden="true">III</span>
-                <h3><span lang="fr">Couper</span><span lang="en">Cut</span></h3>
-                <p>
-                  <span lang="fr">Refactoring sans relâche. Chaque ligne doit mériter sa place.</span>
-                  <span lang="en">Relentless refactoring. Every line has to earn its place.</span>
-                </p>
-              </li>
-              <li>
-                <span class="rn" aria-hidden="true">IV</span>
-                <h3><span lang="fr">Livrer</span><span lang="en">Ship</span></h3>
-                <p>
-                  <span lang="fr">Petit, souvent, en production. Le retour réel tranche.</span>
-                  <span lang="en">Small, often, to production. Real feedback decides.</span>
-                </p>
-              </li>
-            </ol>
           </stack-pk>
         </center-pk>
       </section>
@@ -220,28 +249,28 @@
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
           <stack-pk space="var(--s3)">
             <ikx-section-title id="terms-title" data-eyebrow-fr="04 — Modalités" data-eyebrow-en="04 — Terms">
-              <span lang="fr">Comment on travaille</span><span lang="en">How we work</span>
+              <span lang="fr">Un cadre simple</span><span lang="en">A simple arrangement</span>
             </ikx-section-title>
             <dl class="terms">
               <div>
                 <dt>Format</dt>
                 <dd>
-                  <span lang="fr">Au temps passé, en jours de 7 h, ou forfait mensuel.</span>
-                  <span lang="en">Time and materials (7-hour days), or a monthly retainer.</span>
+                  <span lang="fr">Facturation au temps passé, en jours de 7 h, ou au forfait mensuel.</span>
+                  <span lang="en">Billed on time spent, in 7-hour days, or as a monthly retainer.</span>
                 </dd>
               </div>
               <div>
                 <dt><span lang="fr">Lieu</span><span lang="en">Location</span></dt>
                 <dd>
-                  <span lang="fr">À distance, depuis la France. Sur site ponctuellement.</span>
-                  <span lang="en">Remote, from France. On site when it matters.</span>
+                  <span lang="fr">À distance, depuis la France. Sur site quand la situation le demande.</span>
+                  <span lang="en">Remote, from France. On site when the situation calls for it.</span>
                 </dd>
               </div>
               <div>
                 <dt><span lang="fr">Livrables</span><span lang="en">Deliverables</span></dt>
                 <dd>
-                  <span lang="fr">Code testé, documenté, dans votre dépôt. Il vous appartient.</span>
-                  <span lang="en">Tested, documented code in your repository. It's yours.</span>
+                  <span lang="fr">Du code testé et documenté, dans votre dépôt. Il vous appartient.</span>
+                  <span lang="en">Tested, documented code, in your repository. It belongs to you.</span>
                 </dd>
               </div>
             </dl>
@@ -256,8 +285,8 @@
             <h2 id="contact-title"><span lang="fr">Un projet ?</span><span lang="en">A project?</span></h2>
             <ikx-rule variant="accent"></ikx-rule>
             <p>
-              <span lang="fr">Décrivez-le en quelques lignes. Réponse courte, précise, et honnête si je ne suis pas la bonne personne.</span>
-              <span lang="en">Describe it in a few lines. You'll get a short, precise reply, and an honest one if I'm not the right fit.</span>
+              <span lang="fr">Décrivez-le en quelques lignes. Vous aurez une réponse courte et précise, y compris pour vous dire que je ne suis pas la bonne personne.</span>
+              <span lang="en">Describe it in a few lines. You'll get a short, precise answer, even if it is to say I'm not the right person.</span>
             </p>
             <!-- TODO(content): remplacer par l'adresse pro définitive -->
             <a class="mail" href="mailto:contact@ikanexis.fr">contact@ikanexis.fr</a>
