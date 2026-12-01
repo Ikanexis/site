@@ -1,0 +1,13 @@
+/*
+ * Cascade order (the design system's own loading order):
+ *   1. tokens            — Cinabre tokens + self-hosted fonts (generated from tokens.json)
+ *   2. planks structural — every -pk element's layout CSS, so the page is laid out before
+ *                          the custom elements upgrade
+ *   3. bundle            — the ikx-* components; also binds the planks scale to the tokens
+ *   4. site              — this site's own furniture
+ * planks' tokens.css and styles.css are deliberately NOT loaded: the design system replaces them.
+ */
+@import "./design-system/tokens.css";
+@import "@rgoussu.dev/planks/structural";
+@import "./design-system/bundle.css";
+@import "./site.css";

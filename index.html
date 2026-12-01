@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ikanexis — Ingénierie logicielle</title>
+    <meta
+      name="description"
+      content="Ikanexis, ingénierie logicielle. Quand un projet n\'avance plus, c\'est qu\'il y a trop. J\'enlève ce qui freine : ce qui reste livre."
+    />
+    <meta name="theme-color" content="#141414" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ikanexis — Ingénierie logicielle" />
+    <meta property="og:description" content="Faire juste assez, et le faire bien. ΜΗΔΕΝ ΑΓΑΝ — rien de trop." />
+    <meta property="og:image" content="%VITE_SITE_URL%og-image.png" />
+    <meta property="og:url" content="%VITE_SITE_URL%" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/design-system/fonts/Cinzel-Black.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/design-system/fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body>
+    <header class="top">
+      <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+        <cluster-pk justify="space-between" align="center" space="var(--s0)">
+          <a class="brand" href="#top"><ikx-logo size="30"></ikx-logo></a>
+          <nav aria-label="Navigation">
+            <cluster-pk space="var(--s1)" align="center">
+              <a class="nav-link" href="#situations">Situations</a>
+              <a class="nav-link" href="#resultats"><span lang="fr">Résultats</span><span lang="en">Outcomes</span></a>
+              <a class="nav-link" href="#contact">Contact</a>
+              <div class="lang" role="group" aria-label="Langue / Language">
+                <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+                <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+              </div>
+            </cluster-pk>
+          </nav>
+        </cluster-pk>
+      </center-pk>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <sidebar-pk side="right" sideWidth="16rem" contentWidth="62%" space="var(--s3)" noStretch>
+            <stack-pk space="var(--s2)">
+              <p class="eyebrow">
+                <span lang="fr">Ingénierie logicielle <b>·</b> Tech lead indépendant <b>·</b> France</span>
+                <span lang="en">Software engineering <b>·</b> Independent tech lead <b>·</b> France</span>
+              </p>
+              <h1 id="hero-title">
+                <span lang="fr">Un logiciel qui livre.<span class="cut">Rien de trop.</span></span>
+                <span lang="en">Software that ships.<span class="cut">Nothing in excess.</span></span>
+              </h1>
+              <p class="lede">
+                <span lang="fr">Quand un projet prend du retard, ce sont rarement les efforts qui manquent. Il y a trop : trop de code, trop de couches, trop de chantiers ouverts. J'enlève ce qui freine. Ce qui reste livre.</span>
+                <span lang="en">When a project runs late, effort is rarely what's missing. There is too much: too much code, too many layers, too many things in flight. I remove what slows you down. What remains ships.</span>
+              </p>
+              <cluster-pk space="var(--s-1)" align="center">
+                <ikx-button href="#contact">
+                  <span lang="fr">Décrire votre situation</span><span lang="en">Describe your situation</span>
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" /></svg>
+                </ikx-button>
+                <ikx-button variant="quiet" href="https://github.com/ikanexis">GitHub</ikx-button>
+              </cluster-pk>
+            </stack-pk>
+            <div class="hero-mark">
+              <ikx-logo
+                variant="symbol"
+                size="416"
+                data-aria-label-fr="Le compas-rasoir d'Ikanexis trace un arc rouge"
+                data-aria-label-en="The Ikanexis razor-compass draws a red arc"
+              ></ikx-logo>
+            </div>
+          </sidebar-pk>
+        </center-pk>
+      </section>
+
+      <section id="situations" class="band" aria-labelledby="sit-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <stack-pk space="var(--s1)">
+              <ikx-section-title id="sit-title" data-eyebrow-fr="01 — Situations" data-eyebrow-en="01 — Situations">
+                <span lang="fr">Vous reconnaissez la situation ?</span><span lang="en">Sound familiar?</span>
+              </ikx-section-title>
+              <p class="sec-intro">
+                <span lang="fr">J'interviens seul ou au sein de votre équipe, pour quelques semaines ou dans la durée.</span>
+                <span lang="en">I work on my own or inside your team, for a few weeks or for the long run.</span>
+              </p>
+            </stack-pk>
+            <grid-pk min="15rem" space="var(--s1)">
+              <ikx-card class="svc">
+                <span class="idx">I</span>
+                <h3><span lang="fr">« Chaque livraison prend plus de temps que la précédente. »</span><span lang="en">“Every release takes longer than the last.”</span></h3>
+                <p>
+                  <span lang="fr">Je cherche où le temps se perd, puis je supprime la cause. Les livraisons redeviennent prévisibles.</span>
+                  <span lang="en">I find where the time goes, then remove the cause. Releases become predictable again.</span>
+                </p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">II</span>
+                <h3><span lang="fr">« Plus personne n'ose toucher au code. »</span><span lang="en">“Nobody dares touch the code any more.”</span></h3>
+                <p>
+                  <span lang="fr">Des tests d'abord, pour pouvoir changer sans casser. Ensuite on simplifie, pendant que la production tourne.</span>
+                  <span lang="en">Tests first, so you can change things without breaking them. Then we simplify, while production keeps running.</span>
+                </p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">III</span>
+                <h3><span lang="fr">« Nous avons une idée, pas encore de produit. »</span><span lang="en">“We have an idea, not yet a product.”</span></h3>
+                <p>
+                  <span lang="fr">Une première version en production au plus tôt, conçue pour grandir sans tout réécrire.</span>
+                  <span lang="en">A first version in production as early as possible, built to grow without a rewrite.</span>
+                </p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">IV</span>
+                <h3><span lang="fr">« L'IA devait nous faire gagner du temps. »</span><span lang="en">“AI was supposed to save us time.”</span></h3>
+                <p>
+                  <span lang="fr">Des agents de code tenus par des règles et des tests, et une équipe formée à s'en servir. Le gain devient réel.</span>
+                  <span lang="en">Coding agents held in check by rules and tests, and a team trained to use them. The gain becomes real.</span>
+                </p>
+              </ikx-card>
+            </grid-pk>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <!-- TODO(content): cas tiré du CV, client non nommé — à confirmer avant mise en ligne. -->
+      <section class="band" data-theme="dark" aria-labelledby="case-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="case-title" data-eyebrow-fr="02 — Un cas" data-eyebrow-en="02 — A case">
+              <span lang="fr">Neuf mois de retard</span><span lang="en">Nine months behind</span>
+            </ikx-section-title>
+            <grid-pk min="15rem" space="var(--s1)">
+              <ikx-card class="svc">
+                <span class="idx"><span lang="fr">Le problème</span><span lang="en">The problem</span></span>
+                <p>
+                  <span lang="fr">Une plateforme de trading, dans une banque d'investissement. Neuf mois de retard, et une équipe qui peinait à maîtriser son propre système.</span>
+                  <span lang="en">A trading platform at an investment bank. Nine months late, and a team struggling to master its own system.</span>
+                </p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx"><span lang="fr">L'intervention</span><span lang="en">The work</span></span>
+                <p>
+                  <span lang="fr">26 services ramenés à 9. Une chaîne de livraison refaite. Des décisions d'architecture écrites et partagées.</span>
+                  <span lang="en">26 services cut down to 9. A delivery pipeline rebuilt. Architecture decisions written down and shared.</span>
+                </p>
+              </ikx-card>
+              <ikx-card class="svc" accent>
+                <span class="idx"><span lang="fr">Le résultat</span><span lang="en">The result</span></span>
+                <p>
+                  <span lang="fr">Les livraisons manquées ont été rattrapées.</span>
+                  <span lang="en">The missed deliveries were caught up.</span>
+                </p>
+              </ikx-card>
+            </grid-pk>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="resultats" class="band" aria-labelledby="out-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="out-title" data-eyebrow-fr="03 — Résultats" data-eyebrow-en="03 — Outcomes">
+              <span lang="fr">Ce que vous obtenez</span><span lang="en">What you get</span>
+            </ikx-section-title>
+            <ol class="principles">
+              <li>
+                <span class="rn" aria-hidden="true">I</span>
+                <h3><span lang="fr">Un diagnostic clair</span><span lang="en">A clear diagnosis</span></h3>
+                <p>
+                  <span lang="fr">D'abord : ce qui bloque, ce que cela coûte, par où commencer. Par écrit, sans jargon.</span>
+                  <span lang="en">First: what is blocking, what it costs, where to start. In writing, in plain language.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">II</span>
+                <h3><span lang="fr">Des livraisons visibles</span><span lang="en">Visible deliveries</span></h3>
+                <p>
+                  <span lang="fr">En production, tôt et par petites étapes. Vous voyez le logiciel avancer, pas un rapport d'avancement.</span>
+                  <span lang="en">To production, early and in small steps. You watch the software move forward, not a progress report.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">III</span>
+                <h3><span lang="fr">Moins de code à entretenir</span><span lang="en">Less code to maintain</span></h3>
+                <p>
+                  <span lang="fr">Ce qui ne sert plus est supprimé. Chaque ligne en moins est une ligne que vous ne paierez plus.</span>
+                  <span lang="en">What no longer serves is deleted. Every line removed is a line you stop paying for.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">IV</span>
+                <h3><span lang="fr">Une équipe autonome</span><span lang="en">A team that stands alone</span></h3>
+                <p>
+                  <span lang="fr">Tests, documentation, pratiques transmises. L'objectif est que vous n'ayez plus besoin de moi.</span>
+                  <span lang="en">Tests, documentation, practices handed over. The goal is that you no longer need me.</span>
+                </p>
+              </li>
+            </ol>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section class="band" aria-labelledby="name-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="name-title" data-eyebrow-fr="04 — Le nom" data-eyebrow-en="04 — The name">Ikanexis</ikx-section-title>
+            <div class="etym">
+              <stack-pk class="term" space="var(--s-1)">
+                <p class="greek" lang="grc">ἱκανός</p>
+                <p class="translit">hikanós</p>
+                <p>
+                  <span lang="fr">Suffisant, capable : à la hauteur de la tâche, sans excès.</span>
+                  <span lang="en">Sufficient, capable: equal to the task, and no more.</span>
+                </p>
+              </stack-pk>
+              <div class="plus" aria-hidden="true">+</div>
+              <stack-pk class="term" space="var(--s-1)">
+                <p class="greek" lang="grc">ἕξις</p>
+                <p class="translit">héxis</p>
+                <p>
+                  <span lang="fr">Chez Aristote, l'habileté qui ne s'acquiert que par la pratique.</span>
+                  <span lang="en">In Aristotle, the skill that only practice builds.</span>
+                </p>
+              </stack-pk>
+            </div>
+            <!-- A nested stack-pk takes its own space as its top margin; the div keeps the outer rhythm. -->
+            <div>
+            <stack-pk space="var(--s0)">
+              <p class="verdict">
+                <span lang="fr">Faire juste assez, <em>et le faire bien.</em></span>
+                <span lang="en">Do just enough, <em>and do it well.</em></span>
+              </p>
+              <p class="lineage">
+                <span lang="fr">Le laconisme spartiate, le rasoir d'Ockham, la maxime de Delphes : trois façons de dire la même chose. Le compas-rasoir du logo trace un seul arc, puis s'arrête.</span>
+                <span lang="en">Spartan brevity, Ockham's razor, the Delphic maxim: three ways of saying the same thing. The razor-compass in the logo draws a single arc, then stops.</span>
+              </p>
+            </stack-pk>
+            </div>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section class="band" aria-labelledby="terms-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="terms-title" data-eyebrow-fr="05 — Modalités" data-eyebrow-en="05 — Terms">
+              <span lang="fr">Un cadre simple</span><span lang="en">A simple arrangement</span>
+            </ikx-section-title>
+            <dl class="terms">
+              <div>
+                <dt>Format</dt>
+                <dd><span lang="fr">Facturation au temps passé, en jours de 7 h, ou au forfait mensuel.</span><span lang="en">Billed on time spent, in 7-hour days, or as a monthly retainer.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Lieu</span><span lang="en">Location</span></dt>
+                <dd><span lang="fr">À distance, depuis la France. Sur site quand la situation le demande.</span><span lang="en">Remote, from France. On site when the situation calls for it.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Livrables</span><span lang="en">Deliverables</span></dt>
+                <dd><span lang="fr">Du code testé et documenté, dans votre dépôt. Il vous appartient.</span><span lang="en">Tested, documented code, in your repository. It belongs to you.</span></dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd><span lang="fr">Python, TypeScript, Java.</span><span lang="en">Python, TypeScript, Java.</span></dd>
+              </div>
+            </dl>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="contact" class="contact" data-theme="dark" aria-labelledby="contact-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk class="contact-stack" space="var(--s2)">
+            <ikx-maxim lang="fr"></ikx-maxim>
+            <h2 id="contact-title"><span lang="fr">Parlons-en.</span><span lang="en">Let's talk.</span></h2>
+            <ikx-rule variant="accent"></ikx-rule>
+            <p>
+              <span lang="fr">Décrivez votre situation en quelques lignes. Vous aurez une réponse courte et précise, y compris pour vous dire que je ne suis pas la bonne personne.</span>
+              <span lang="en">Describe your situation in a few lines. You'll get a short, precise answer, even if it is to say I'm not the right person.</span>
+            </p>
+            <!-- TODO(content): remplacer par l'adresse pro définitive -->
+            <a class="mail" href="mailto:contact@ikanexis.fr">contact@ikanexis.fr</a>
+            <ikx-link href="https://github.com/ikanexis">GitHub</ikx-link>
+          </stack-pk>
+        </center-pk>
+      </section>
+    </main>
+
+    <footer class="foot" data-theme="dark">
+      <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+        <cluster-pk justify="space-between" space="var(--s0)">
+          <span>© <span data-year>2026</span> Ikanexis — Romain Goussu EI</span>
+          <!-- TODO(content): compléter le SIRET (mention légale obligatoire, LCEN art. 6) -->
+          <span class="mono">SIRET [à compléter]</span>
+          <span>
+            <span lang="fr">Hébergé par GitHub Pages (GitHub, Inc.). Aucun cookie, aucun traceur.</span>
+            <span lang="en">Hosted on GitHub Pages (GitHub, Inc.). No cookies, no trackers.</span>
+          </span>
+        </cluster-pk>
+      </center-pk>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

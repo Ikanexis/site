@@ -1,0 +1,55 @@
+/* Ikanexis — Cinabre — generated from tokens.json by scripts/tokens.mjs. Do not edit. */
+@font-face { font-family: "Cinzel"; font-weight: 900; font-display: swap; src: url("./fonts/Cinzel-Black.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("./fonts/Inter-400.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("./fonts/Inter-500.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("./fonts/Inter-700.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("./fonts/JetBrainsMono-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Noto Serif"; font-weight: 700; font-display: swap; src: url("./fonts/NotoSerif-Bold-Greek.woff2") format("woff2"); }
+
+:root,
+[data-theme="light"] {
+  --encre: #141414;
+  --marbre: #EFEDE8;
+  --cinabre: #D7261E;
+  --cinabre-texte: #C4221B;
+  --cinabre-clair: #FF5A4E;
+  --pierre: #5E5A52;
+  --surface: #EFEDE8;
+  --surface-raised: #FFFFFF;
+  --text: #141414;
+  --text-muted: #5E5A52;
+  --accent: #D7261E;
+  --accent-text: #C4221B;
+  --border: #C9C5BC;
+  --border-strong: #5E5A52;
+  --hone: #5A5A5A;
+  --font-display: Cinzel, "Noto Serif", Georgia, serif;
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --font-greek: "Noto Serif", Georgia, serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+[data-theme="dark"] {
+  --surface: #141414;
+  --surface-raised: #1F1E1C;
+  --text: #EFEDE8;
+  --text-muted: #B5B2AB;
+  --accent: #FF5A4E;
+  --accent-text: #FF5A4E;
+  --border: #3A3836;
+  --border-strong: #8A867E;
+  --hone: #9A9A9A;
+}
