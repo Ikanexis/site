@@ -9,6 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc -p . --noEmit",
+    "tokens": "node scripts/tokens.mjs",
     "verify": "npm run typecheck && npm run build"
   },
   "engines": {

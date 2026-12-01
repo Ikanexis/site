@@ -1,107 +1,282 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <!-- TODO(content): real title + description -->
-    <title>Ikanexis</title>
-    <meta name="description" content="Ikanexis — company website." />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="stylesheet" href="/src/styles/index.css" />
+    <title>Ikanexis — Ingénierie logicielle</title>
+    <meta
+      name="description"
+      content="Ikanexis : ingénierie logicielle, architecture et refactoring. Faire juste assez, et le faire bien. ΜΗΔΕΝ ΑΓΑΝ — rien de trop."
+    />
+    <meta name="theme-color" content="#141414" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ikanexis — Ingénierie logicielle" />
+    <meta property="og:description" content="Faire juste assez, et le faire bien. ΜΗΔΕΝ ΑΓΑΝ — rien de trop." />
+    <meta property="og:image" content="%VITE_SITE_URL%og-image.png" />
+    <meta property="og:url" content="%VITE_SITE_URL%" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/design-system/fonts/Cinzel-Black.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/design-system/fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/index.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
+    <header class="top">
       <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
         <cluster-pk justify="space-between" align="center" space="var(--s0)">
-          <a class="brand" href="./" aria-label="Ikanexis — home">Ikanexis</a>
-          <nav aria-label="Primary">
+          <a class="brand" href="#top"><ikx-logo size="30"></ikx-logo></a>
+          <nav aria-label="Navigation">
             <cluster-pk space="var(--s1)" align="center">
-              <a href="#services">Services</a>
-              <a href="#about">About</a>
-              <a class="button" href="#contact">Contact</a>
+              <a class="nav-link" href="#services"><span lang="fr">Prestations</span><span lang="en">Services</span></a>
+              <a class="nav-link" href="#principes"><span lang="fr">Principes</span><span lang="en">Principles</span></a>
+              <a class="nav-link" href="#contact">Contact</a>
+              <div class="lang" role="group" aria-label="Langue / Language">
+                <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+                <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+              </div>
             </cluster-pk>
           </nav>
         </cluster-pk>
       </center-pk>
     </header>
 
-    <main id="main">
-      <!-- TODO(content): every sentence below is placeholder copy. -->
-      <section class="hero">
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <stack-pk space="var(--s1)">
-            <p class="eyebrow">Ikanexis</p>
-            <h1>One line that says what Ikanexis does.</h1>
-            <p class="lede">
-              A second sentence for who it is for and why it matters. Replace this placeholder
-              with the real pitch.
-            </p>
-            <cluster-pk space="var(--s0)">
-              <a class="button" href="#contact">Get in touch</a>
-              <a class="button button-quiet" href="#services">What we do</a>
-            </cluster-pk>
+          <sidebar-pk side="right" sideWidth="18rem" contentWidth="58%" space="var(--s3)" noStretch>
+            <stack-pk space="var(--s2)">
+              <p class="eyebrow">
+                <span lang="fr">Ingénierie logicielle <b>·</b> France <b>·</b> à distance</span>
+                <span lang="en">Software engineering <b>·</b> France <b>·</b> remote</span>
+              </p>
+              <h1 id="hero-title">
+                <span lang="fr">Du logiciel.<span class="cut">Rien de trop.</span></span>
+                <span lang="en">Software.<span class="cut">Nothing in excess.</span></span>
+              </h1>
+              <p class="lede">
+                <span lang="fr">Concevoir, livrer, simplifier. Une ingénierie impitoyablement efficace, ancrée dans l'état de l'art.</span>
+                <span lang="en">Design, ship, simplify. Ruthlessly efficient engineering, grounded in the state of the art.</span>
+              </p>
+              <cluster-pk space="var(--s-1)" align="center">
+                <ikx-button href="#contact">
+                  <span lang="fr">Parler d'un projet</span><span lang="en">Discuss a project</span>
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" /></svg>
+                </ikx-button>
+                <ikx-button variant="quiet" href="https://github.com/ikanexis">GitHub</ikx-button>
+              </cluster-pk>
+            </stack-pk>
+            <div class="hero-mark">
+              <ikx-logo
+                variant="symbol"
+                size="416"
+                data-aria-label-fr="Le compas-rasoir d'Ikanexis trace un arc rouge"
+                data-aria-label-en="The Ikanexis razor-compass draws a red arc"
+              ></ikx-logo>
+            </div>
+          </sidebar-pk>
+        </center-pk>
+      </section>
+
+      <section class="band" data-theme="dark" aria-labelledby="name-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="name-title" data-eyebrow-fr="01 — Le nom" data-eyebrow-en="01 — The name">Ikanexis</ikx-section-title>
+            <div class="etym">
+              <stack-pk class="term" space="var(--s-1)">
+                <p class="greek" lang="grc">ἱκανός</p>
+                <p class="translit">hikanós</p>
+                <p>
+                  <span lang="fr">Suffisant, capable. Ce qui est à la hauteur de la tâche, sans plus.</span>
+                  <span lang="en">Sufficient, capable. Equal to the task, and no more.</span>
+                </p>
+              </stack-pk>
+              <div class="plus" aria-hidden="true">+</div>
+              <stack-pk class="term" space="var(--s-1)">
+                <p class="greek" lang="grc">ἕξις</p>
+                <p class="translit">héxis</p>
+                <p>
+                  <span lang="fr">Chez Aristote, la disposition acquise par la pratique. Le métier dans la main.</span>
+                  <span lang="en">In Aristotle, a disposition acquired through practice. Craft in the hand.</span>
+                </p>
+              </stack-pk>
+            </div>
+            <!-- A nested stack-pk takes its own space as its top margin; the div keeps the outer rhythm. -->
+            <div>
+            <stack-pk space="var(--s0)">
+              <p class="verdict">
+                <span lang="fr">Faire juste assez, <em>et le faire bien.</em></span>
+                <span lang="en">Do just enough, <em>and do it well.</em></span>
+              </p>
+              <p class="lineage">
+                <span lang="fr">Le laconisme spartiate, le rasoir d'Ockham, la maxime de Delphes. Le compas-rasoir de la marque forme un Λ, trace un arc et s'arrête là.</span>
+                <span lang="en">Spartan laconism, Ockham's razor, the Delphic maxim. The brand's razor-compass forms a Λ, draws one arc, and stops there.</span>
+              </p>
+            </stack-pk>
+            </div>
           </stack-pk>
         </center-pk>
       </section>
 
-      <section id="services" class="band">
+      <section id="services" class="band" aria-labelledby="svc-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <stack-pk space="var(--s2)">
-            <h2>Services</h2>
-            <grid-pk min="16rem" space="var(--s1)">
-              <box-pk class="card" padding="var(--s1)">
-                <stack-pk space="var(--s-1)">
-                  <h3>Service one</h3>
-                  <p>Placeholder — a short description of the first offering.</p>
-                </stack-pk>
-              </box-pk>
-              <box-pk class="card" padding="var(--s1)">
-                <stack-pk space="var(--s-1)">
-                  <h3>Service two</h3>
-                  <p>Placeholder — a short description of the second offering.</p>
-                </stack-pk>
-              </box-pk>
-              <box-pk class="card" padding="var(--s1)">
-                <stack-pk space="var(--s-1)">
-                  <h3>Service three</h3>
-                  <p>Placeholder — a short description of the third offering.</p>
-                </stack-pk>
-              </box-pk>
+          <stack-pk space="var(--s3)">
+            <stack-pk space="var(--s1)">
+              <ikx-section-title id="svc-title" data-eyebrow-fr="02 — Prestations" data-eyebrow-en="02 — Services">
+                <span lang="fr">Ce que je fais</span><span lang="en">What I do</span>
+              </ikx-section-title>
+              <p class="sec-intro">
+                <span lang="fr">Développeur et tech lead. J'interviens seul ou au sein de votre équipe.</span>
+                <span lang="en">Developer and tech lead. I work solo or embedded in your team.</span>
+              </p>
+            </stack-pk>
+            <grid-pk min="15rem" space="var(--s1)">
+              <ikx-card class="svc">
+                <span class="idx">I</span>
+                <h3><span lang="fr">Développement &amp; tech lead</span><span lang="en">Development &amp; tech lead</span></h3>
+                <p>
+                  <span lang="fr">Concevoir et livrer un produit, de l'architecture à la mise en production.</span>
+                  <span lang="en">Design and ship a product, from architecture to production.</span>
+                </p>
+                <p class="tags">Python · TypeScript · Java</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">II</span>
+                <h3><span lang="fr">Refactoring &amp; dette technique</span><span lang="en">Refactoring &amp; tech debt</span></h3>
+                <p>
+                  <span lang="fr">Ramener un code existant à l'essentiel. Les tests d'abord, puis on coupe.</span>
+                  <span lang="en">Bring an existing codebase back to essentials. Tests first, then we cut.</span>
+                </p>
+                <p class="tags">TDD · legacy · audit</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">III</span>
+                <h3>Architecture</h3>
+                <p>
+                  <span lang="fr">Modéliser le métier, découper par domaine. Un monolithe modulaire tant qu'il suffit.</span>
+                  <span lang="en">Model the domain, split by bounded context. A modular monolith for as long as it's enough.</span>
+                </p>
+                <p class="tags">DDD · modulith · clean architecture</p>
+              </ikx-card>
+              <ikx-card class="svc">
+                <span class="idx">IV</span>
+                <h3><span lang="fr">Outillage &amp; IA</span><span lang="en">Tooling &amp; AI</span></h3>
+                <p>
+                  <span lang="fr">Automatiser la chaîne de développement : CI, scaffolding, agents de code encadrés.</span>
+                  <span lang="en">Automate the delivery chain: CI, scaffolding, well-harnessed coding agents.</span>
+                </p>
+                <p class="tags">CI/CD · developer tooling · LLM agents</p>
+              </ikx-card>
             </grid-pk>
           </stack-pk>
         </center-pk>
       </section>
 
-      <section id="about" class="band">
+      <section id="principes" class="band" aria-labelledby="pr-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <switcher-pk threshold="40rem" space="var(--s2)">
-            <h2>About</h2>
-            <stack-pk space="var(--s0)">
-              <p>Placeholder — who is behind Ikanexis, and the way the company works.</p>
-              <p>Placeholder — a second paragraph: background, values, track record.</p>
-            </stack-pk>
-          </switcher-pk>
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="pr-title" data-eyebrow-fr="03 — Méthode" data-eyebrow-en="03 — Method">
+              <span lang="fr">Quatre principes</span><span lang="en">Four principles</span>
+            </ikx-section-title>
+            <ol class="principles">
+              <li>
+                <span class="rn" aria-hidden="true">I</span>
+                <h3><span lang="fr">Comprendre</span><span lang="en">Understand</span></h3>
+                <p>
+                  <span lang="fr">Le problème avant la solution. Le métier avant le code.</span>
+                  <span lang="en">The problem before the solution. The domain before the code.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">II</span>
+                <h3><span lang="fr">Prouver</span><span lang="en">Prove</span></h3>
+                <p>
+                  <span lang="fr">Un test écrit d'abord. Ce qui n'est pas vérifié n'est pas fini.</span>
+                  <span lang="en">A test written first. What isn't verified isn't done.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">III</span>
+                <h3><span lang="fr">Couper</span><span lang="en">Cut</span></h3>
+                <p>
+                  <span lang="fr">Refactoring sans relâche. Chaque ligne doit mériter sa place.</span>
+                  <span lang="en">Relentless refactoring. Every line has to earn its place.</span>
+                </p>
+              </li>
+              <li>
+                <span class="rn" aria-hidden="true">IV</span>
+                <h3><span lang="fr">Livrer</span><span lang="en">Ship</span></h3>
+                <p>
+                  <span lang="fr">Petit, souvent, en production. Le retour réel tranche.</span>
+                  <span lang="en">Small, often, to production. Real feedback decides.</span>
+                </p>
+              </li>
+            </ol>
+          </stack-pk>
         </center-pk>
       </section>
 
-      <section id="contact" class="band">
+      <section class="band" aria-labelledby="terms-title">
         <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
-          <stack-pk space="var(--s1)">
-            <h2>Contact</h2>
-            <p>Placeholder — how to reach Ikanexis (email, form, booking link).</p>
+          <stack-pk space="var(--s3)">
+            <ikx-section-title id="terms-title" data-eyebrow-fr="04 — Modalités" data-eyebrow-en="04 — Terms">
+              <span lang="fr">Comment on travaille</span><span lang="en">How we work</span>
+            </ikx-section-title>
+            <dl class="terms">
+              <div>
+                <dt>Format</dt>
+                <dd>
+                  <span lang="fr">Au temps passé, en jours de 7 h, ou forfait mensuel.</span>
+                  <span lang="en">Time and materials (7-hour days), or a monthly retainer.</span>
+                </dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Lieu</span><span lang="en">Location</span></dt>
+                <dd>
+                  <span lang="fr">À distance, depuis la France. Sur site ponctuellement.</span>
+                  <span lang="en">Remote, from France. On site when it matters.</span>
+                </dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Livrables</span><span lang="en">Deliverables</span></dt>
+                <dd>
+                  <span lang="fr">Code testé, documenté, dans votre dépôt. Il vous appartient.</span>
+                  <span lang="en">Tested, documented code in your repository. It's yours.</span>
+                </dd>
+              </div>
+            </dl>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="contact" class="contact" data-theme="dark" aria-labelledby="contact-title">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk class="contact-stack" space="var(--s2)">
+            <ikx-maxim lang="fr"></ikx-maxim>
+            <h2 id="contact-title"><span lang="fr">Un projet ?</span><span lang="en">A project?</span></h2>
+            <ikx-rule variant="accent"></ikx-rule>
+            <p>
+              <span lang="fr">Décrivez-le en quelques lignes. Réponse courte, précise, et honnête si je ne suis pas la bonne personne.</span>
+              <span lang="en">Describe it in a few lines. You'll get a short, precise reply, and an honest one if I'm not the right fit.</span>
+            </p>
+            <!-- TODO(content): remplacer par l'adresse pro définitive -->
+            <a class="mail" href="mailto:contact@ikanexis.fr">contact@ikanexis.fr</a>
+            <ikx-link href="https://github.com/ikanexis">GitHub</ikx-link>
           </stack-pk>
         </center-pk>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="foot" data-theme="dark">
       <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
         <cluster-pk justify="space-between" space="var(--s0)">
-          <span>© <span data-year>2026</span> Ikanexis</span>
-          <!-- TODO(content): legal notice / mentions légales link -->
+          <span>© <span data-year>2026</span> Ikanexis — Romain Goussu EI</span>
+          <!-- TODO(content): compléter le SIRET (mention légale obligatoire, LCEN art. 6) -->
+          <span class="mono">SIRET [à compléter]</span>
+          <span>
+            <span lang="fr">Hébergé par GitHub Pages (GitHub, Inc.). Aucun cookie, aucun traceur.</span>
+            <span lang="en">Hosted on GitHub Pages (GitHub, Inc.). No cookies, no trackers.</span>
+          </span>
         </cluster-pk>
       </center-pk>
     </footer>
