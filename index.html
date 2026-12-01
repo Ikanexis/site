@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- TODO(content): real title + description -->
+    <title>Ikanexis</title>
+    <meta name="description" content="Ikanexis — company website." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/index.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+        <cluster-pk justify="space-between" align="center" space="var(--s0)">
+          <a class="brand" href="./" aria-label="Ikanexis — home">Ikanexis</a>
+          <nav aria-label="Primary">
+            <cluster-pk space="var(--s1)" align="center">
+              <a href="#services">Services</a>
+              <a href="#about">About</a>
+              <a class="button" href="#contact">Contact</a>
+            </cluster-pk>
+          </nav>
+        </cluster-pk>
+      </center-pk>
+    </header>
+
+    <main id="main">
+      <!-- TODO(content): every sentence below is placeholder copy. -->
+      <section class="hero">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s1)">
+            <p class="eyebrow">Ikanexis</p>
+            <h1>One line that says what Ikanexis does.</h1>
+            <p class="lede">
+              A second sentence for who it is for and why it matters. Replace this placeholder
+              with the real pitch.
+            </p>
+            <cluster-pk space="var(--s0)">
+              <a class="button" href="#contact">Get in touch</a>
+              <a class="button button-quiet" href="#services">What we do</a>
+            </cluster-pk>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="services" class="band">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s2)">
+            <h2>Services</h2>
+            <grid-pk min="16rem" space="var(--s1)">
+              <box-pk class="card" padding="var(--s1)">
+                <stack-pk space="var(--s-1)">
+                  <h3>Service one</h3>
+                  <p>Placeholder — a short description of the first offering.</p>
+                </stack-pk>
+              </box-pk>
+              <box-pk class="card" padding="var(--s1)">
+                <stack-pk space="var(--s-1)">
+                  <h3>Service two</h3>
+                  <p>Placeholder — a short description of the second offering.</p>
+                </stack-pk>
+              </box-pk>
+              <box-pk class="card" padding="var(--s1)">
+                <stack-pk space="var(--s-1)">
+                  <h3>Service three</h3>
+                  <p>Placeholder — a short description of the third offering.</p>
+                </stack-pk>
+              </box-pk>
+            </grid-pk>
+          </stack-pk>
+        </center-pk>
+      </section>
+
+      <section id="about" class="band">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <switcher-pk threshold="40rem" space="var(--s2)">
+            <h2>About</h2>
+            <stack-pk space="var(--s0)">
+              <p>Placeholder — who is behind Ikanexis, and the way the company works.</p>
+              <p>Placeholder — a second paragraph: background, values, track record.</p>
+            </stack-pk>
+          </switcher-pk>
+        </center-pk>
+      </section>
+
+      <section id="contact" class="band">
+        <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+          <stack-pk space="var(--s1)">
+            <h2>Contact</h2>
+            <p>Placeholder — how to reach Ikanexis (email, form, booking link).</p>
+          </stack-pk>
+        </center-pk>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <center-pk maxWidth="var(--page)" gutters="var(--gutter)">
+        <cluster-pk justify="space-between" space="var(--s0)">
+          <span>© <span data-year>2026</span> Ikanexis</span>
+          <!-- TODO(content): legal notice / mentions légales link -->
+        </cluster-pk>
+      </center-pk>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

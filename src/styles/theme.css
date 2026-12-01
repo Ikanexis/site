@@ -1,0 +1,201 @@
+/*
+ * Ikanexis theme, layered on planks tokens. Layout stays in the markup (planks elements);
+ * this file owns colour, type and the few pieces of site furniture (header, buttons, cards).
+ * The palette is a neutral placeholder — rebrand by changing the tokens below.
+ */
+
+:root {
+  /* planks tokens we retune */
+  --ratio: 1.4;
+  --measure: 65ch;
+  --font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* page geometry */
+  --page: 68rem;
+  --gutter: clamp(1rem, 4vw, 2rem);
+
+  /* palette: light */
+  --bg: #fbfbfa;
+  --surface: #ffffff;
+  --ink: #16181d;
+  --muted: #5b616e;
+  --line: #e3e5e8;
+  --accent: #1f4fd8;
+  --accent-ink: #ffffff;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --surface: #171a20;
+    --ink: #eceef2;
+    --muted: #a0a7b4;
+    --line: #2a2f3a;
+    --accent: #7da2ff;
+    --accent-ink: #0f1115;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--s3);
+}
+
+body {
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* planks clamps everything to --measure; sections are full-bleed, their content is not. */
+section {
+  max-inline-size: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  max-inline-size: 20ch;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  inset-block-start: var(--s-1);
+  inset-inline-start: var(--s-1);
+  padding: var(--s-2) var(--s-1);
+  background: var(--surface);
+  transform: translateY(-300%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* ---- header / footer ---- */
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  padding-block: var(--s-1);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-block-end: 1px solid var(--line);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-header nav a:not(.button) {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-header nav a:not(.button):hover {
+  color: var(--ink);
+}
+
+.site-footer {
+  padding-block: var(--s2);
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-block-start: 1px solid var(--line);
+}
+
+/* ---- sections ---- */
+.hero {
+  padding-block: clamp(4rem, 14vw, 9rem);
+}
+
+.band {
+  padding-block: clamp(3rem, 8vw, 5rem);
+  border-block-start: 1px solid var(--line);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.lede {
+  color: var(--muted);
+  font-size: 1.2rem;
+  max-inline-size: 52ch;
+}
+
+/* ---- furniture ---- */
+.button {
+  display: inline-block;
+  padding: 0.6em 1.1em;
+  color: var(--accent-ink);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  filter: brightness(1.08);
+}
+
+.button-quiet {
+  color: var(--ink);
+  background: transparent;
+  border-color: var(--line);
+}
+
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.card p {
+  color: var(--muted);
+}

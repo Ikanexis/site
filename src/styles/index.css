@@ -1,0 +1,10 @@
+/*
+ * Cascade order matters:
+ *   1. planks styles     — tokens (modular scale, --measure) + global resets
+ *   2. planks structural — every -pk element's layout CSS, so the page is laid out
+ *                          before the custom elements upgrade (no flash of unstyled layout)
+ *   3. theme             — the Ikanexis look; the only file that knows about colour and type
+ */
+@import "@rgoussu.dev/planks/styles";
+@import "@rgoussu.dev/planks/structural";
+@import "./theme.css";
