@@ -140,7 +140,7 @@ html[data-lang="en"] [lang="fr"]:not(html) {
 }
 
 h1 {
-  font: 900 clamp(2.125rem, 5.2vw, 3.75rem) / 1.08 var(--font-display);
+  font: 900 clamp(1.875rem, 4.6vw, 3.25rem) / 1.1 var(--font-display);
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -156,7 +156,7 @@ h1 .cut {
 .lede {
   font-size: clamp(1.125rem, 2vw, 1.3125rem);
   line-height: 1.55;
-  max-inline-size: 40ch;
+  max-inline-size: 46ch;
 }
 
 .ikx-btn svg {
@@ -217,30 +217,6 @@ h1 .cut {
   .hero-mark .ikx-compass-edge {
     animation: none;
   }
-}
-
-/* ---- facts ---- */
-.facts-band {
-  padding-block: var(--space-12);
-  border-block-end: 1px solid var(--border);
-}
-
-.facts {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: var(--space-8) var(--space-12);
-}
-
-.facts dt {
-  font: 900 3rem/1 var(--font-display);
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-block-end: var(--space-3);
-}
-
-.facts dd {
-  color: var(--text-muted);
-  max-inline-size: 34ch;
 }
 
 /* ---- sections ---- */
@@ -330,9 +306,13 @@ h1 .cut {
   color: var(--text-muted);
 }
 
-.svc .tags {
-  font: 500 0.75rem/1.6 var(--font-mono);
-  letter-spacing: 0.02em;
+.svc .idx {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* A card that holds only a label and one statement reads as body text. */
+.svc .idx + p {
   color: var(--text);
 }
 
@@ -382,7 +362,7 @@ h1 .cut {
 /* Terms */
 .terms {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
   border: 2px solid var(--text);
 }
 
